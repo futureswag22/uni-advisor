@@ -1,0 +1,4 @@
+Academic Integrity and Plagiarism Policy
+All submitted assignments, code, and projects must be the student's own work.
+Copying from other teams or submitting code you cannot explain during the oral defense results in a zero for the assignment or project.
+Using AI assistants is permitted only when declared and when the student fully understands the work.

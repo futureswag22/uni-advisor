@@ -1,0 +1,4 @@
+Academic Probation and Standing
+A student is placed on Academic Probation if their cumulative GPA falls below 2.0.
+Students on probation are limited to registering a maximum of 12 credit hours per semester and must meet with their academic advisor before registration.
+Four consecutive semesters on probation may result in academic dismissal.

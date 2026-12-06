@@ -1,0 +1,4 @@
+University Attendance Policy
+Students must attend at least 75% of all scheduled lectures and labs for each course.
+If a student's unexcused absence exceeds 25%, they will be barred from sitting the final exam and will receive a DN (Denied) grade, which counts as 0.0 in GPA calculations.
+Medical absences require an official hospital report submitted to Student Affairs within 5 working days.

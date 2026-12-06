@@ -1,0 +1,61 @@
+{
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Introduction to Programming",
+      "credits": 3,
+      "prerequisites": []
+    },
+    {
+      "code": "CS201",
+      "name": "Data Structures",
+      "credits": 3,
+      "prerequisites": [
+        "CS101"
+      ]
+    },
+    {
+      "code": "AI301",
+      "name": "Machine Learning",
+      "credits": 3,
+      "prerequisites": [
+        "CS201",
+        "MATH201"
+      ]
+    },
+    {
+      "code": "AIM414",
+      "name": "Autonomous Intelligent Systems",
+      "credits": 3,
+      "prerequisites": [
+        "AI301"
+      ]
+    }
+  ],
+  "advising_slots": [
+    {
+      "slot_id": "S1",
+      "advisor": "Dr. Ahmed Hassan",
+      "day": "Monday",
+      "time": "10:00 AM",
+      "status": "booked",
+      "booked_by": "Youssef"
+    },
+    {
+      "slot_id": "S2",
+      "advisor": "Dr. Sara Ali",
+      "day": "Tuesday",
+      "time": "12:00 PM",
+      "status": "booked",
+      "booked_by": "Youssef"
+    },
+    {
+      "slot_id": "S3",
+      "advisor": "Dr. Omar Khaled",
+      "day": "Wednesday",
+      "time": "02:00 PM",
+      "status": "booked",
+      "booked_by": "Ali Mohamed"
+    }
+  ]
+}

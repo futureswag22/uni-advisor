@@ -1,0 +1,5 @@
+Undergraduate Graduation Requirements
+To graduate with a Bachelor's degree in Computer Science and AI, a student must:
+1. Complete at least 132 credit hours including all core and elective requirements.
+2. Maintain a minimum cumulative GPA of 2.0.
+3. Successfully pass the Senior Graduation Project (6 credits) and complete summer training.
